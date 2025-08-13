@@ -1,0 +1,10 @@
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\bin\Debug\Jogo da Velha.exe.config
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\bin\Debug\Jogo da Velha.exe
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\bin\Debug\Jogo da Velha.pdb
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\obj\Debug\Jogo da Velha.csproj.AssemblyReference.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\obj\Debug\Jogo_da_Velha.frmJogovelha.resources
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\obj\Debug\Jogo_da_Velha.Properties.Resources.resources
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\obj\Debug\Jogo da Velha.csproj.GenerateResource.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\obj\Debug\Jogo da Velha.csproj.CoreCompileInputs.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\obj\Debug\Jogo da Velha.exe
+C:\Users\gabsy\OneDrive\Área de Trabalho\Jogo da Velha\Jogo da Velha\obj\Debug\Jogo da Velha.pdb
